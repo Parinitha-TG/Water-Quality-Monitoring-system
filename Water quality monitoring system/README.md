@@ -18,7 +18,21 @@ The system measures **temperature, pH, and TDS (Total Dissolved Solids)** in wat
   - Live values shown on **LCD**  
 
 ---
+# 🔧 Hardware Requirements
 
+This project requires the following hardware components:
+
+- **ESP32 Development Board** (main controller)  
+- **DS18B20 Temperature Sensor** (with waterproof probe)  
+- **Analog pH Sensor Module**  
+- **Analog TDS (Total Dissolved Solids) Sensor Module**  
+- **16x2 LCD Display with I2C Module** (to show readings)  
+- **4.7kΩ Resistor** (pull-up for DS18B20 data pin)  
+- **Breadboard & Jumper Wires** (for connections)  
+- **USB Cable (Micro USB)** (for programming ESP32 & power)  
+- **External 5V Power Supply (optional)** if powering sensors separately  
+
+---
 ## ⚙️ Features
 
 - 🌡️ Real-time temperature monitoring  
@@ -46,9 +60,10 @@ The system measures **temperature, pH, and TDS (Total Dissolved Solids)** in wat
 - **Analog Out → GPIO 34**  
 
 ### ESP32 ↔️ TDS Sensor
-- **Analog Out → GPIO 35**  
+- **Analog Out → GPIO 35**
 
 ---
+<img width="1930" height="1088" alt="image" src="https://github.com/user-attachments/assets/d9f7c5aa-5c0b-484a-a9f8-f7101d16c2dc" />
 
 ## 📝 Code
 
@@ -106,3 +121,4 @@ Feel free to use, modify, and share.
 ## 👨‍💻 Author
 
 Parinitha T G
+
