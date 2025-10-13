@@ -2,6 +2,8 @@
 
 This project is a **Water Quality Monitoring System** built using an **ESP32**, **pH sensor**, **TDS sensor**, and **DS18B20 temperature sensor**.  
 The system measures **temperature, pH, and TDS (Total Dissolved Solids)** in water and displays the readings on a **16x2 I2C LCD display**.
+<img width="1930" height="1088" alt="image" src="https://github.com/user-attachments/assets/d9f7c5aa-5c0b-484a-a9f8-f7101d16c2dc" />
+
 
 ---
 
@@ -63,7 +65,6 @@ This project requires the following hardware components:
 - **Analog Out → GPIO 35**
 
 ---
-<img width="1930" height="1088" alt="image" src="https://github.com/user-attachments/assets/d9f7c5aa-5c0b-484a-a9f8-f7101d16c2dc" />
 
 ## 📝 Code
 
